@@ -35,4 +35,7 @@ make sure u click the page first before hitting play cuz some browsers block sou
 ## tweaking it
 if u wanna mess with it u can change the tempo or swap the guitar sound for something else. u can also play with the room and delay numbers if u want it more or less spacey. 
 
+## License
+MIT License. Do whatever you want with it.
+
 hope u enjoy the vibe 🎧
