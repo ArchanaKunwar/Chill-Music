@@ -13,9 +13,9 @@ Here's what the code looks like when its running:
 ---
 ### What is it?
 
-This is a piece of soft, chill music. It features an acoustic guitar and some gentle bass and drums. I used Strudel to create this music – and split it up into parts to allow it to build up and then gently fade out at the end.
+This is a piece of soft, chill music. It features an acoustic guitar and some gentle bass and drums. I used Strudel to create this music and split it up into parts to allow it to build up and then gently fade out at the end.
 
-At the centre of this music is a lovely D major chord sequence. Initially, only nylon guitar chords (with reverb) are played – then later a small arpeggio is added. Finally the full music is played (including both drums and bass). The end of the music then gradually fades out – allowing it to ‘float off’. Great for listening to whilst studying, or simply relaxing.
+At the centre of this music is a lovely D major chord sequence. Initially, only nylon guitar chords (with reverb) are played then later a small arpeggio is added. Finally the full music is played (including both drums and bass). The end of the music then gradually fades out, allowing it to ‘float off’. Great for listening to whilst studying, or simply relaxing.
 
 ---
 
