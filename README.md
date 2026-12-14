@@ -8,6 +8,9 @@ yo so i made this short chill vibe music in strudel. its just a quick relaxing l
 
 --
 
+Here's what the code looks like when its running:
+![Project Screenshot](Short-Chill.png)
+
 ## what is this
 its basically a chill acoustic guitar track with some soft bass and light drums. i made it using strudel and arranged it into different sections so it builds up and then fades out at the end. 
 
